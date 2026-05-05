@@ -32,11 +32,8 @@ function App() {
         <section className="flex flex-col gap-5">
           <div className="flex flex-col gap-5">
             <div>
-              <p className="text-muted-foreground mb-2 text-xs tracking-[0.28em] uppercase">
-                {profile.name}
-              </p>
               <h1 className="font-heading text-3xl leading-tight font-medium tracking-tight sm:text-5xl">
-                Everything is a system.
+                I&apos;m Tobias Törnros.
               </h1>
             </div>
             <p className="text-muted-foreground text-sm leading-7 sm:text-base">

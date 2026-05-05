@@ -1,5 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router"
-import { RiArrowLeftLine, RiArrowRightUpLine } from "@remixicon/react"
+import { RiArrowLeftLine } from "@remixicon/react"
 import { Badge } from "@workspace/ui/components/badge"
 import { Button } from "@workspace/ui/components/button"
 
@@ -17,45 +17,23 @@ function DomainRoute() {
 
   return (
     <main className="bg-background min-h-svh">
-      <div className="mx-auto flex min-h-svh w-full max-w-2xl flex-col gap-12 px-5 py-8 sm:px-8 sm:py-14">
-        <header className="flex items-center justify-between gap-4">
-          <Button asChild variant="ghost" size="sm">
+      <div className="mx-auto flex min-h-svh w-full max-w-xl flex-col px-5 py-8 sm:px-8 sm:py-14">
+        <header className="flex items-center gap-4 text-xs">
+          <Button asChild variant="ghost" size="xs">
             <Link to="/">
               <RiArrowLeftLine className="size-4" />
-              saibot.dev
+              Home
             </Link>
           </Button>
-          <Badge variant="outline">{page.status}</Badge>
         </header>
 
-        <section className="flex flex-1 flex-col justify-center gap-6">
+        <section className="flex flex-1 flex-col justify-center py-12">
           <div>
-            <p className="text-muted-foreground mb-2 text-xs tracking-[0.28em] uppercase">
-              domain
-            </p>
-            <h1 className="font-heading text-4xl leading-tight font-medium tracking-tight sm:text-6xl">
+            <h1 className="font-heading text-4xl leading-none font-medium tracking-tight sm:text-6xl">
               {page.title}
             </h1>
           </div>
-          <p className="text-muted-foreground max-w-xl text-sm leading-7 sm:text-base">
-            {page.description}
-          </p>
-          <ul className="text-muted-foreground space-y-2 text-sm leading-7">
-            {page.notes.map((note) => (
-              <li key={note}>- {note}</li>
-            ))}
-          </ul>
-          <div>
-            <Button asChild variant="outline" size="sm">
-              <a href={`https://${page.domain}`} rel="noreferrer" target="_blank">
-                Visit {page.domain}
-                <RiArrowRightUpLine className="size-4" />
-              </a>
-            </Button>
-          </div>
         </section>
-
-        <footer className="text-muted-foreground border-t pt-4 text-xs">saibot.dev</footer>
       </div>
     </main>
   )

@@ -17,7 +17,8 @@ export type DomainPage = {
 export const profile = {
   name: "Tobias Törnros",
   handle: "saibot.dev",
-  intro: "Everything is a system. I build tools, products, and small internet things by stripping complexity down to its useful core.",
+  intro:
+    "I build software products and small tools, mostly around systems, automation, and making complex things easier to work with.",
   status: ["Stockholm", "founder", "founding engineer", "systems"] as const,
   bullets: [
     "Founding Engineer at QA.tech, building agents for quality assurance.",
@@ -59,5 +60,5 @@ export const domainPages = [
 ] satisfies Array<DomainPage>
 
 export function getDomainPage(slug: string) {
-  return domainPages.find((page) => page.slug === slug)
+  return domainPages.find((page) => page.slug === slug || page.domain === slug)
 }
