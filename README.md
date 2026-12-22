@@ -1,21 +1,23 @@
-# TanStack Start + shadcn/ui
+# saibot.dev
 
-This is a template for a new TanStack Start project with React, TypeScript, and shadcn/ui.
+Personal site for Tobias Törnros. Built with TanStack Start, React, and Tailwind CSS.
 
-## Adding components
-
-To add components to your app, run the following command:
+## Development
 
 ```bash
-npx shadcn@latest add button
+pnpm install
+pnpm dev
 ```
 
-This will place the ui components in the `components` directory.
+## Editing content
 
-## Using components
+All profile copy, experience, capabilities, and links live in `src/data/profile.ts`.
 
-To use the components in your app, import them as follows:
+## Checks
 
-```tsx
-import { Button } from "@/components/ui/button";
+```bash
+pnpm typecheck
+pnpm lint
+pnpm check
+pnpm build
 ```
